@@ -1,0 +1,10 @@
+ORDERNUMBER,QUANTITYORDERED,PRICEEACH,ORDERLINENUMBER,SALES,ORDERDATE,DAYS_SINCE_LASTORDER,STATUS,PRODUCTLINE,MSRP,PRODUCTCODE,CUSTOMERNAME,PHONE,ADDRESSLINE1,CITY,POSTALCODE,COUNTRY,CONTACTLASTNAME,CONTACTFIRSTNAME,DEALSIZE
+90001,2,50.00,1,100.00,05/01/2024,10,Shipped,Classic Cars,60,SYN_01,Buyer Alpha,555-0101,100 Synthetic Rd,Jakarta,10110,Indonesia,Synthetic,Alice,Small
+90001,5,50.00,2,250.00,05/01/2024,10,Shipped,Vintage Cars,55,SYN_02,Buyer Alpha,555-0101,100 Synthetic Rd,Jakarta,10110,Indonesia,Synthetic,Alice,Small
+90002,10,50.00,1,500.00,18/01/2024,15,Cancelled,Motorcycles,55,SYN_03,Buyer Beta,555-0102,200 Synthetic Rd,Bandung,40111,Indonesia,Synthetic,Bob,Small
+90003,4,100.00,1,400.00,04/03/2024,58,Shipped,Classic Cars,95,SYN_01,Buyer Alpha,555-0101,100 Synthetic Rd,Jakarta,10110,Indonesia,Synthetic,Alice,Small
+90004,3,100.00,1,300.00,08/03/2024,20,Shipped,Planes,110,SYN_04,Buyer Gamma,555-0199,300 Synthetic Rd,Surabaya,60111,Indonesia,Synthetic,Carol,Small
+90005,5,50.00,1,250.00,12/03/2024,25,Shipped,Ships,60,SYN_05,Buyer Delta,555-0199,400 Synthetic Rd,Medan,20111,Indonesia,Synthetic,Dan,Small
+90006,2,100.00,1,200.00,15/03/2024,30,Shipped,Trucks and Buses,105,SYN_06,Buyer Epsilon,555-0105,500 Synthetic Rd,Semarang,50111,Indonesia,Synthetic,Eve,Small
+90007,3,50.00,1,150.00,20/03/2024,35,Shipped,Trains,60,SYN_07,Buyer Zeta,555-0106,600 Synthetic Rd,Bali,80111,Indonesia,Synthetic,Frank,Small
+90008,2,50.00,1,100.00,26/03/2024,40,Shipped,Vintage Cars,55,SYN_02,Buyer Eta,555-0107,700 Synthetic Rd,Solo,57111,Indonesia,Synthetic,Grace,Small

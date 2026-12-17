@@ -1,0 +1,8 @@
+slice_name,status_scope,country_filter,product_line_filter,line_count,order_count,buyer_count,units,sales_usd
+Portfolio Overview (All Statuses = Tableau Screenshot),ALL,ALL,ALL,2747,298,89,96428,9760221.71
+Portfolio Overview (Excl. Cancelled = SQL Primary),EXCL_CANCELLED,ALL,ALL,2687,294,89,94390,9565734.23
+Portfolio Overview (Shipped Only),SHIPPED_ONLY,ALL,ALL,2541,277,89,88764,9019093.94
+Treemap Reference: Classic Cars (All Statuses),ALL,ALL,Classic Cars,949,193,86,33373,3842868.54
+Country Reference: USA (All Statuses),ALL,USA,ALL,928,103,32,33020,3355575.69
+Country Reference: USA (Excl. Cancelled),EXCL_CANCELLED,USA,ALL,914,102,32,32566,3310218.03
+Country + Product Reference: USA + Classic Cars (Excl. Cancelled),EXCL_CANCELLED,USA,Classic Cars,310,64,30,10986,1264980.7

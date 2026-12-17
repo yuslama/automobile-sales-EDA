@@ -1,0 +1,7 @@
+status,line_count,distinct_order_count,distinct_buyer_count,total_units,reported_sales_cents,reported_sales_usd,computed_sales_usd,rounding_discrepancy_usd
+Shipped,2541,277,89,88764,901909394,9019093.94,9019094.0,-0.06
+Cancelled,60,4,4,2038,19448748,194487.48,194487.48,0.0
+Resolved,47,4,4,1660,15071828,150718.28,150718.28,0.0
+On Hold,44,4,4,1879,17897919,178979.19,178979.19,0.0
+In Process,41,6,6,1490,14472996,144729.96,144729.96,0.0
+Disputed,14,3,3,597,7221286,72212.86,72212.86,0.0
